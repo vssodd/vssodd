@@ -6,11 +6,13 @@
 
 | When | Step | Where to look |
 |---|---|---|
-| Spring 2025 | **Python**, Skillbox course | [python-homework](https://github.com/vssodd/python-homework) |
+| Spring 2025 | **Python**, Skillbox course | [Python](https://github.com/vssodd/learning-path/tree/main/01-python) |
 | Summer 2025 | **First projects of my own** | [Vessel heel calculator](https://github.com/vssodd/-Vessel-Angle-Calculator), [AI marketing hub](https://github.com/vssodd/ai_marketing_hub) |
-| Autumn 2025 | **HTML and CSS** | [html-css-homework](https://github.com/vssodd/html-css-homework) |
-| Nov 2025 to Jun 2026 | **QA automation**, Hillel IT School | [qa-automation-homework](https://github.com/vssodd/qa-automation-homework), [Cypress test task](https://github.com/vssodd/aqa-inforce-vladyslav-synytskyi) |
+| Autumn 2025 | **HTML and CSS** | [HTML and CSS](https://github.com/vssodd/learning-path/tree/main/02-html-css) |
+| Nov 2025 to Jun 2026 | **QA automation**, Hillel IT School | [QA automation](https://github.com/vssodd/learning-path/tree/main/03-qa-automation), [Cypress test task](https://github.com/vssodd/aqa-inforce-vladyslav-synytskyi) |
 | December 2026 | **Mira**, built with the help of AI | [Website](https://vssodd.github.io/mira/) |
+
+All coursework is in one place: **[learning-path](https://github.com/vssodd/learning-path)**.
 
 ## Mira
 
